@@ -1,0 +1,20 @@
+:root {
+  --color-forest: #0f2e0e;
+  --color-gold: #9f813b;
+  --color-gold-text: #6f5210;
+  --color-champagne: #e1d7b6;
+  --color-champagne-soft: #eee7d8;
+  --color-taupe: #6a5847;
+  --color-lavender: #e7e3ec;
+  --color-charcoal: #313131;
+  --color-stone: #e9e2d9;
+  --color-ivory: #f6f1e7;
+  --color-white: #ffffff;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+  --space-section: clamp(4.5rem, 9vw, 9rem);
+  --page-gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --content-max: 90rem;
+  --focus-ring: 0 0 0 3px #f6f1e7, 0 0 0 6px #0f2e0e;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}

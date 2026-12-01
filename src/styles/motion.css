@@ -1,0 +1,23 @@
+[data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+[data-reveal].is-reveal-pending {
+  opacity: 0;
+  transform: translateY(1.5rem);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: none;
+  transition: opacity 640ms var(--ease-out), transform 640ms var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

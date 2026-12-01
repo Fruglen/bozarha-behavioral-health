@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "dist/client",
+  "functions": {
+    "api/render.js": { "includeFiles": "dist/server/seo-pages.json" }
+  },
+  "routes": [
+    {
+      "src": "/(assets/.*|favicon\\.svg|og-cover\\.jpg|bozarha-logo\\.svg|component-credits\\.html)",
+      "dest": "/$1",
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'",
+        "X-Frame-Options": "SAMEORIGIN",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+      }
+    },
+    { "src": "/(.*)", "dest": "/api/render?__route=/$1" }
+  ]
+}

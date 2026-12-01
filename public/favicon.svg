@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>Bozarha</title>
+  <path d="M5 24C5 12 15 5 28 5h13c11 0 18 8 18 20v14c0 13-9 20-23 20H23C12 59 5 51 5 39Z" fill="#07543e"/>
+  <path d="M23 47V17h9c8 0 12 3 12 8s-4 7-12 7h-3m3 0c9 0 14 3 14 8s-5 8-14 8h-9" fill="none" stroke="#edbf4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 42V25c0-8 6-13 15-13m-4 40h6c11 0 17-5 17-12 0-4-2-7-5-9" fill="none" stroke="#edbf4b" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M13 46h8" fill="none" stroke="#edbf4b" stroke-width="2.3" stroke-linecap="round"/>
+</svg>
